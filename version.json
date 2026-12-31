@@ -1,7 +1,7 @@
 {
-  "latest": 8,
-  "minimum": 7,
-  "version": "1.3.0",
-  "url": "https://github.com/yousef-nasser-daaboul/alkannani-releases/releases/download/v1.3.0/alkannani.apk",
-  "notes": "أوقات الصلاة في سوريا من جداول جديدة لكل مدينة. ويمكن إيقاف الأذان بزر التشغيل، أو بقلب الجوال بعد تفعيله من الإعدادات."
+  "latest": 13,
+  "minimum": 13,
+  "version": "1.4.0",
+  "url": "https://github.com/yousef-nasser-daaboul/alkannani-releases/releases/download/v1.4.0/alkannani.apk",
+  "notes": "صار اسم التطبيق «الجامع». الجديد: التقويم الهجري والميلادي مع جدول أوقات الشهر، واتجاه القبلة، والأذكار، والمسبحة، وتنبيه قبل الصلاة بنصف ساعة، وتذكير يوم الجمعة. وإيقاف الأذان صار يكتم صوته."
 }
